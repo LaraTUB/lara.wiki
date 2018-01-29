@@ -12,10 +12,16 @@ Use Cases:
 * Read out Issue (summarize)
 * "Vague Things" (What can i do? Anything important for me?)
 
+
+***
+
+
 Welcome Message:
 
 **Lara:** Hi, I'm Lara. How can I help you?
 
+
+***
 
 
 * list issues in repository X
@@ -34,6 +40,8 @@ _ -- loops through -- _
 
 // Maybe Lara should respond differently depending on the amount of issues. So if e.g. there are more than 10 issues, Lara could ask if the user is looking for anything specific
 
+
+***
 
 
 * Filters (issues assigned to me, latest issues, ...), "Vague Things"
@@ -58,6 +66,8 @@ _ -- loops through -- _
 **Lara:** We looked at these five issues
 
 
+***
+
 
 * Add a comment to an Issue
 
@@ -67,6 +77,8 @@ _ -- loops through -- _
 
 **User:** ...
 
+
+***
 
 
 * Github Projects (listing, creating, moving cards, select projects within repo/organisation)
@@ -95,6 +107,8 @@ _ -- loops through -- _
 **Lara:** *reads body*
 
 
+***
+
 
 * Stats / Insights
 
@@ -103,15 +117,21 @@ _ -- loops through -- _
 **Lara:** You have made an average of 5 commits per day, althought you peaked in December with 10 commits per day.
 
 
+***
+
 
 * Pull Requests (review, comment)
 // Is this really a use case?
 
 
+***
+
 
 * Lates Commit/Branch etc
 // Maybe warning 
 
+
+***
 
 
 * Read out Issue (summarize)
