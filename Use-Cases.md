@@ -11,14 +11,19 @@ Use Cases:
 * "Vague Things" (What can i do? Anything important for me?)
 
 Welcome Message:
+
 **Lara:** Hi, I'm Lara. How can I help you?
 
 
 
 * list issues in repository X
+
 **User:** List all issues of the lara repository.
+
 **Lara:** Ok, _Name_. There are 4 open issues. Should I read them all out?
+
 **User:** Yes.
+
 **Lara:** Ok, the first _issue number_ #: _issue title_.
 * loops through *
 
