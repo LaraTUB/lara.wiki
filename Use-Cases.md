@@ -1,6 +1,3 @@
-Thursday after 17:00
-Next meeting with Tim on the 12.2.
-
 Use Cases:
 * list issues in repository X
 * Filters (issues assigned to me, latest issues, ...)
